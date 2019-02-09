@@ -1,5 +1,8 @@
 # pinboard.in bookmarker
 
+
+![pinboard.in bookmarker logo](pinboard.in_bookmarker_logo.png "pinboard.in bookmarker logo")
+
 pinboard.in bookmarker is a macOS Safari App Extension that allows you to submit links to [pinboard.in](https://pinboard.in/faq/).
  
 It supports submitting the URL, title, description, tags, indication if you want to read the page later and if the web link should be public or private.

@@ -38,3 +38,7 @@ Next you should enable the Safari extension by openening Safari and going to `Pr
 After enabling the extension you should see the toolbar button and if you also have configured the API token you should be ready to start submitting web links.
 
 ![Safari extensions toolbar button and popover](pinboard_bookmarker_popover.png "Safari extensions toolbar button and popover")
+
+## Contact us
+
+Issues, feature requests or other questions can be submitted using the [github issues functionality](https://github.com/kristofa/pinboard.in_bookmarker/issues).

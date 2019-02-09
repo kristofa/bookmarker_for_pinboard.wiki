@@ -25,7 +25,7 @@ You configure the API token by opening the `pinboard.in bookmarker.app` applicat
 ![pinboard.in bookmarker config screen](pinboard_bookmarker_config_api_key_missing.png "pinboard.in bookmarker config screen")
 
 Copy you API token, paste it in the API Token field and press the `Update API Token` button.
-This will store your API token in the macOS keychain where it can be retrieved my the Safari App extension when submitting links.
+This will store your API token in the macOS keychain where it can be retrieved by the Safari App extension when submitting links.
 
 The app also allows you to configure default values for 'Read later' and 'Private'.
 

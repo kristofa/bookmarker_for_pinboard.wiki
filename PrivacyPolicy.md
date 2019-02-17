@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Kristof Adriaenssens built the 'pinboard.in bookmarker' Safari App Extension as an Open Source app.
+Kristof Adriaenssens built the 'Bookmarker for Pinboard' Safari App Extension as an Open Source app.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my application.
 
@@ -37,5 +37,5 @@ I may update the Privacy Policy in case of changes in future versions of the app
 
 ## Contact Us
 
-If you have any questions or suggestions about the Privacy Policy, do not hesitate to [submit an issue](https://github.com/kristofa/pinboard.in_bookmarker/issues).
+If you have any questions or suggestions about the Privacy Policy, do not hesitate to [submit an issue](https://github.com/kristofa/bookmarker_for_pinboard/issues).
 

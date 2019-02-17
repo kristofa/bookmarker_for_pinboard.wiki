@@ -20,7 +20,7 @@ The extension stores your API token in Keychain, submits web links to pinboard.i
 
 The first thing you have to do is configure your API token.  The API token is unique to your pinboard account, should be kept private, and is used by the extension to add links to your pinboard account. You can find your API token at [pinboard.in](https://pinboard.in) by going to `Settings`-> `Password`.
 
-You configure the API token by opening the `pinboard.in bookmarker.app` application. This will show following window:
+You configure the API token by opening the `bookmarker for pinboard.app` application. This will show following window:
 
 ![bookmarker for pinboard config screen](config_api_key_missing.png "bookmarker for pinboard config screen")
 

@@ -11,7 +11,7 @@ You can only use the extension if you have a pinboard account and the extension 
 
 The extension stores your API token in Keychain, submits web links to pinboard.in and does not share any other information with anyone else.
 
-**Bookmarker for Pinboard is not yet available in the App Store but will hopefully be available soon.**
+Bookmarker for Pinboard is [available in the App Store](https://itunes.apple.com/de/app/bookmarker-for-pinboard/id1451400394?l=en&mt=12).
 
 
 ## Getting started

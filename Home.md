@@ -40,7 +40,7 @@ After enabling the extension you should see the toolbar button and if you also h
 ![Safari extension toolbar button and popover](popover.png "Safari extension toolbar button and popover")
 
 Some usage tips:
-   1. Pressing Enter in the Description or Tags textfields will submit the URL to pinboard. (since v1.3) 
+   1. Pressing Enter in the Description or Tags textfields will submit the URL to pinboard. No need to go and press the "Add bookmark" button. (since v1.3) 
    2. When you select text in the webpage and open the popover the selected text will be used as description. (since v1.4)
    3. You can use the keyboard shortcut ctrl + alt + a to open the popover. (since v1.6)
 

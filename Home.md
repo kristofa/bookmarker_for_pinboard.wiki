@@ -43,6 +43,7 @@ Some usage tips:
    1. Pressing Enter in the Description or Tags textfields will submit the URL to pinboard. No need to go and press the "Add bookmark" button. (since v1.3) 
    2. When you select text in the webpage and open the popover the selected text will be used as description. (since v1.4)
    3. You can use the keyboard shortcut ctrl + alt + a to open the popover. (since v1.6)
+   4. When you are re-adding an existing bookmark we will populate the existing properties and you will be able to update them. We'll also show you when the bookmark was initially created. (since v1.7)
 
 ## Contact us
 
